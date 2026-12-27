@@ -1,5 +1,6 @@
-
+```sh
 #!/usr/bin/env human --curious --obsessive --humor=dry
+```
 
 Hey I'm Mehmet
 I live in Sofia-BG
